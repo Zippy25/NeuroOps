@@ -1,0 +1,26 @@
+Build artifact for broken-repo
+Generated at: 20260131_090241
+Status: AWAITING_OVERRIDE
+
+Logs:
+[09:02:15] 🚀 Initializing pipeline for https://github.com/test/broken-repo [main]
+[09:02:15] 🔹 Phase: Checkout
+[09:02:16] ✅ Local source detected at C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\broken-repo
+[09:02:16] 🔹 Phase: Install Dependencies
+[09:02:18] ✅ Dependencies synchronized.
+[09:02:18] 🔹 Phase: Static Analysis
+[09:02:18] 🧪 Analyzing broken-repo codebase for integrity...
+[09:02:19] ❌ SYNTAX ERROR in main.py:   File "C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\broken-repo\main.py"...
+[09:02:19] 🔧 ACTIVATING NEURAL HEALING: Analyzing repair vectors...
+[09:02:20] ⏸️ MISSION PAUSED: Operator Governance Approval Required.
+[09:02:25] ⏳ Waiting for operator action to apply fix or override...
+[09:02:30] ⏳ Waiting for operator action to apply fix or override...
+[09:02:35] ⏳ Waiting for operator action to apply fix or override...
+🔨 Operator approved resuming pipeline.
+[09:02:39] 🔁 Re-running static analysis after operator fix...
+[09:02:39] ❌ SYNTAX ERROR in main.py:   File "C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\broken-repo\main.py"...
+[09:02:39] ❌ Fix did not resolve all issues. Awaiting further operator action.
+[09:02:39] 🔹 Phase: Run Tests
+[09:02:40] ✅ Tests passed.
+[09:02:40] 🔹 Phase: Build
+[09:02:41] ✅ Build artifact generated.

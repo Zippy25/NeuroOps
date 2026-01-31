@@ -1,0 +1,17 @@
+Build artifact for sample-repo
+Generated at: 20260130_115641
+Status: RUNNING
+
+Logs:
+[11:56:34] 🚀 Initializing pipeline for https://github.com/test/sample-repo [main]
+[11:56:34] 🔹 Phase: Checkout
+[11:56:35] ✅ Local source detected at C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\sample-repo
+[11:56:35] 🔹 Phase: Install Dependencies
+[11:56:37] ✅ Dependencies synchronized.
+[11:56:37] 🔹 Phase: Static Analysis
+[11:56:37] 🧪 Analyzing sample-repo codebase for integrity...
+[11:56:39] ✅ Code integrity verified. 0 syntax errors.
+[11:56:39] 🔹 Phase: Run Tests
+[11:56:40] ✅ Tests passed.
+[11:56:40] 🔹 Phase: Build
+[11:56:41] ✅ Build artifact generated.

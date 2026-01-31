@@ -1,0 +1,16 @@
+Build artifact for Heapsort.py
+Generated at: 20260130_215152
+Status: RUNNING
+
+Logs:
+[21:51:46] 🚀 Initializing pipeline for https://github.com/joeyajames/Python/blob/master/Sorting%20Algorithms/Heapsort.py [main]
+[21:51:46] 🔹 Phase: Checkout
+[21:51:47] ✅ Local source detected at C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\Heapsort.py
+[21:51:47] 🔹 Phase: Install Dependencies
+[21:51:49] ✅ Dependencies synchronized.
+[21:51:49] 🔹 Phase: Static Analysis
+[21:51:49] 🧪 Analyzing Heapsort.py codebase for integrity...
+[21:51:50] 🔹 Phase: Run Tests
+[21:51:51] ✅ Tests passed.
+[21:51:51] 🔹 Phase: Build
+[21:51:52] ✅ Build artifact generated.

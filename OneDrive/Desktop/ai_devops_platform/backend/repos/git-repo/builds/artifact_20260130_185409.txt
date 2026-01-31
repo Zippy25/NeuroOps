@@ -1,0 +1,26 @@
+Build artifact for git-repo
+Generated at: 20260130_185409
+Status: COMPLETED
+
+Logs:
+[18:54:03] 🚀 Initializing pipeline for https://gerrit.googlesource.com/git-repo [main]
+[18:54:03] 🔹 Phase: Checkout
+[18:54:03] 🔹 Phase: Checkout
+[18:54:04] ✅ Local source detected at C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\Hello-World
+[18:54:04] 🔹 Phase: Install Dependencies
+[18:54:04] ✅ Local source detected at C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\git-repo
+[18:54:04] 🔹 Phase: Install Dependencies
+[18:54:06] ✅ Dependencies synchronized.
+[18:54:06] 🔹 Phase: Static Analysis
+[18:54:06] 🧪 Analyzing Hello-World codebase for integrity...
+[18:54:06] ✅ Dependencies synchronized.
+[18:54:06] 🔹 Phase: Static Analysis
+[18:54:06] 🧪 Analyzing git-repo codebase for integrity...
+[18:54:07] 🔹 Phase: Run Tests
+[18:54:07] 🔹 Phase: Run Tests
+[18:54:08] ✅ Tests passed.
+[18:54:08] 🔹 Phase: Build
+[18:54:08] ✅ Tests passed.
+[18:54:08] 🔹 Phase: Build
+[18:54:09] ✅ Build artifact generated.
+[18:54:09] ✅ Build artifact generated.

@@ -1,0 +1,16 @@
+Build artifact for main.sh
+Generated at: 20260130_185709
+Status: RUNNING
+
+Logs:
+[18:57:03] 🚀 Initializing pipeline for main.sh [main]
+[18:57:03] 🔹 Phase: Checkout
+[18:57:04] ✅ Local source detected at C:\Users\Sivasanthosh\OneDrive\Desktop\ai_devops_platform\backend\repos\main.sh
+[18:57:04] 🔹 Phase: Install Dependencies
+[18:57:06] ✅ Dependencies synchronized.
+[18:57:06] 🔹 Phase: Static Analysis
+[18:57:06] 🧪 Analyzing main.sh codebase for integrity...
+[18:57:07] 🔹 Phase: Run Tests
+[18:57:08] ✅ Tests passed.
+[18:57:08] 🔹 Phase: Build
+[18:57:09] ✅ Build artifact generated.
