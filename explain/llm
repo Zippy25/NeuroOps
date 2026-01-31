@@ -1,0 +1,4 @@
+{
+  "prediction_score": 0.87,
+  "explanation": "Prediction based on project complexity and CI/CD configuration."
+}
